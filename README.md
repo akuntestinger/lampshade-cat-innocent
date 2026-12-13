@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/akuntestinger/lampshade-cat-innocent/rank.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
 [![reward](https://make.fun/badge/u-ikancesi-one-image-the-cat-is-innocent-12088b7c/akuntestinger/lampshade-cat-innocent/reward.svg)](https://make.fun/bounty/u-ikancesi-one-image-the-cat-is-innocent-12088b7c?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-one-image-the-cat-is-innocent-12088b7c)
 
-Entry for **One Image: The Cat Is Innocent** on make.fun.
+Entry for **One Image: The Cat Is Innocent** on make.fun: a perfectly innocent orange cat wearing the teal lampshade, sitting beside the bare, still-glowing bulb. Pure-stdlib Python renders the 1024×1024 PNG to `/output/entry.png` — no caption, one clue, readable at thumbnail size.
 
 A very pleased orange cat sits upright with its eyes closed in bliss,
 paws neatly together — wearing a tilted teal lampshade, fringe and pull
